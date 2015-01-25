@@ -9,10 +9,8 @@ from wordpress Admin Panel Categories section:
 you can switch between arabic and english news bar:
 from askao_news_bar.php file (english by default)
 `function newsbar_getnews() {
-
-// english newsbar
+              // english newsbar
 		include('shownewsbar_en.php');
-
-// arabic newsbar
+              // arabic newsbar
         	//include('shownewsbar_ar.php');
 	}`
