@@ -1,4 +1,4 @@
-News bar plugin for wordpress en/ar
+**News bar plugin for wordpress en/ar**
 
 copy askao_news_bar folder in path:
 `wp-content/plugins/`
@@ -8,9 +8,7 @@ from wordpress Admin Panel Categories section:
 
 you can switch between arabic and english news bar:
 from askao_news_bar.php file (english by default)
-`function newsbar_getnews() {
-              // english newsbar
-		include('shownewsbar_en.php');
-              // arabic newsbar
-        	//include('shownewsbar_ar.php');
+`function newsbar_getnews() {      
+		include('shownewsbar_en.php'); // english newsbar
+        	//include('shownewsbar_ar.php'); // arabic newsbar
 	}`
